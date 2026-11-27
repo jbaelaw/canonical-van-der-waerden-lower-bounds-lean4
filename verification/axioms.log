@@ -1,0 +1,7 @@
+'Erdos190Lower.exists_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos190Lower.eventually_representative_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos190Lower.canonical_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos190Lower.multicolor_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos190Lower.fixed_palette_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos190Lower.eight_color_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos190Lower.dyadic_palette_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
